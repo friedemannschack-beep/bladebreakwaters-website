@@ -156,3 +156,5 @@ footer summary{font-size:16px;color:#fff;justify-content:flex-start}
 .vision figcaption{font-size:14px;color:var(--muted,inherit);margin-top:10px}
 .refs{font-size:13px;opacity:.8;padding-left:20px;margin:10px 0 0}
 .ans a{color:inherit;overflow-wrap:anywhere}
+.nav .lang{font-weight:600}
+:lang(de) :is(h2,h3){hyphens:auto}:lang(de) :is(h1,h2,h3){overflow-wrap:break-word}@media(max-width:560px){:lang(de) h1{hyphens:auto}}
